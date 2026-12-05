@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div id="s1">
+        <div id="s2">
+            <div >
+                <i class="fa-brands fa-leanpub"></i>
+                <h2>Vivekananda</h2>
+                <h2>Global University</h2>
+            </div>
+            <ul>
+                <li style="list-style-type: none;">Learn</li>
+                <li>Grow</li>
+                <li>Achieve</li>
+            </ul>
+        </div>
+        <div>
+            <h2>"Your Futur</h2>
+            <h2>Our Mission"</h2>
+        </div>
+    </div>
+    <fieldset>
+        <div>
+            <i class="fa-solid fa-users-line"></i>
+            <div>
+                <h1>Student Regestration </h1>
+                <p>please fill in your details to registor</p>
+            </div>
+            <h1 id="f">Form</h1>
+        </div>
+        <form>
+            <label for="name"><i class="fa-solid fa-user-tie"></i>Student Name</label>
+            <input id="name" type="text" pattern="[A-Za-z ]?" placeholder="Enter your full name" required>
+            <label for="email"><i class="fa-solid fa-envelope"></i>Email Address</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+            <label for="tel"><i class="fa-solid fa-phone"></i>Mobile Number</label>
+            <input id="tel" type="tel" placeholder="Enter your number" required>
+            <label for="dob"><i class="fa-regular fa-calendar-days"></i>Date Of Birth</label>
+            <input id="dob" type="date" placeholder="Select your date of birth" required>
+            <p><i class="fa-solid fa-user-group"></i>Gender</p>
+            <div id="gen">
+                <input id="m" type="radio" required value="m" name="Gender" requied>
+                <label for="m">Male</label>
+                <input id="f" type="radio" required value="f" name="Gender">
+                <label for="f">Female</label>
+                <input id="o" type="radio" required value="o" name="Gender">
+                <label for="o">Other</label>
+            </div>
+            <label for="course"><i class="fa-solid fa-user-graduate"></i>Course</label>
+            <input list="degree" id="course" placeholder="Select your course" required>
+            <datalist id="degree">
+                <option value="btech">Btech</option>
+                <option value="bsc">Bsc</option>
+                <option value="agriculter">Agriculture</option>
+                <option value="ba">Bachelor of Art</option>
+                <option value="bba">Bachelor of Bussiness Administration</option>
+            </datalist>
+            <label for="address"><i class="fa-solid fa-house"></i>Address</label>
+            <textarea id="address">Enter your address......</textarea>
+            <label for="pass"><i class="fa-solid fa-masks-theater"></i>Password</label>
+            <input id="pass" type="password" placeholder="Create your password">
+            <div id="button">
+                <button type="submit"><i class="fa-solid fa-right-from-bracket"></i>Submit</button>
+                <button type="reset"><i class="fa-solid fa-arrow-rotate-left"></i>Reset</button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>

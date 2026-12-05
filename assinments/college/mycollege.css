@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+    color: #FAA6FF;
+}
+
+#tab{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0F1020;
+    margin-bottom:0px ;
+}
+#tab #logo img{
+    width: 120px;
+    border-radius: 50%;
+}
+#tab #logo {
+    display: flex;
+    width: 20%;
+    position: relative;
+    left: 40px;
+}
+#tab #logo p{
+    font-size: 50px;
+}
+#tab nav{
+    display: flex;
+    justify-content: space-between;
+    gap:100px;
+    position: absolute;
+    right: 200px;
+    font-size: 30px;
+}
+#tab nav a{
+    text-decoration: none;
+    cursor:pointer;
+}
+#tab nav a:hover{
+    text-decoration:2px underline yellowgreen;
+}
+#home {
+    color: white;
+  position: relative;
+  width: 100%;
+  height: 1000px;
+
+  background: url("colbul.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 150px;
+  z-index: 1;
+}
+
+#home::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+  z-index: -1;
+}
+ #home h3{
+    font-size: 70px;
+    position: relative;
+    left:40px;
+}
+ #home h1{
+    position: relative;
+    font-size:90px ;
+    left:40px;
+}
+ #home ul{
+    display:flex;
+    gap:50px;
+    font-size:40px ;
+    margin-left: 20px;
+    position: relative;
+    left:40px;
+}
+ #home p{
+    font-size: 40px;
+    position: relative;
+    left:40px;
+}
+#home button{
+    color: white;
+    height:50px;
+    width:20%;
+    border-radius:2rem;
+    margin-top: 20px;
+    position: relative;
+    left:10px;
+    font-size: 20px;
+    border-color: blue;
+    background: transparent;
+    position: relative;
+    left: 40px;
+}
+#ab{
+    position: relative;
+    bottom: 0;
+    display: flex;
+    gap:100px;
+    background-color:#2F195F;
+}
+#ab #c1{
+    width: 30%;
+    position: relative;
+    left: 40px;
+}
+#ab #c1 h1{
+    font-size: 70px;
+}
+#ab #c1 p{
+    font-size: 40px;
+}
+#ab #c1 button{
+    background: transparent;
+    width: 150px;
+    height:50px ;
+    
+}
+#ab #c2{
+    display: flex;
+    background-color:#7353BA;
+    height: 300px;
+    position: relative;
+    top:40px;
+    right: 20px;
+    border-radius:2rem ;
+    width: 70%;
+
+}
+#ab #c2 div{
+    position: relative;
+    top:20px;
+    width: 25%;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    place-items: center;
+    place-content: center;
+    gap:0px;
+    height: 80%;
+}
+#ab #c2 div i{
+    font-size: 60px;
+    color: #0f1020dc;
+}
+#ab #c2 div h1{
+    font-size: 80px;
+}
+#ab #c2 div p{
+   font-size: 40px;
+}
+#ab #c2  .bod{
+    border-left: 4px solid rgb(32, 10, 199);
+}
+#ab #c1 button{
+    height:50px;
+    width:20%;
+    border-radius:2rem;
+    margin-top: 20px;
+    position: relative;
+    left:10px;
+    font-size: 20px;
+    border-color: blue;
+    background: transparent;
+}
+#course{
+    width: 100vw;
+    padding: 20px;
+    background-color:#2F195F;
+}
+#course h1{
+    text-align: center;
+    margin-bottom:20px;
+    font-size: 90px;
+}   
+#course div{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+}
+#course div figure{
+    background-color: #7353BA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items:center;
+    border-radius: 2rem;
+}
+#course div figure img{
+    width:80%;
+    border-radius: 10px;
+    height: 50%;
+}
+#course div figure figcaption{
+    font-size: 40px;
+}
+
+
+
+
+
+#facility{
+    width: 100vw;
+    padding: 20px;
+    background-color: #2F195F;
+}
+#facility h1{
+    text-align: center;
+    margin-bottom:20px;
+    font-size: 90px;
+}   
+#facility div{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+}
+#facility div figure{
+    background-color: #7353BA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items:center;
+    border-radius: 2rem;
+}
+#facility div figure img{
+    width:80%;
+    border-radius: 10px;
+    height: 50%;
+}
+#facility div figure figcaption{
+    font-size: 40px;
+}
+#contact{
+    position: relative;
+    top:0px;
+    display:flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items:center;
+    padding: 30px 20px;
+    gap:20px;
+    background-color:#2F195F;
+}
+#contact div{
+}
+#contact #cbox h1{
+    font-size: 90px;;
+}
+#contact #cbox p{
+    font-size: 40px;
+}
+#contact .cbox1{
+    display: flex;
+    align-items: center;
+    gap:12px;
+}
+#contact .cbox1 i{
+    font-size: 30px;
+}
+#contact .cbox1 p{
+    font-size: 30px;
+}
+#contact form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    width: 350px;
+}
+#contact form #name-email{
+    display: flex;
+    gap:10px;
+}
+#contact form input,#contact form textarea{
+    width:100%;
+    padding:8px 12px;
+    border:1px solid #3b82f6;
+    border-radius: 5px;
+}
+#contact form button{
+    padding: 10px;
+    background-color: #2563eb;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+    font-weight: bold; 
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color:#2563eb;
+    font-size: 40px;
+}
+footer div{
+    display: flex;
+}
