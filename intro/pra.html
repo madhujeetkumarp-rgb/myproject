@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pra.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   <header>
+      <h4>My Portfolio</h4>
+      <nav>
+         <a href="#into">Home</a>
+         <a href="#abo">About</a>
+         <a href="#skil">Skills</a>
+         <a href="#mypro">Projects</a>
+         <a href="#con">Contact</a>
+      </nav>
+   </header>
+   <div id="into">   
+      <h1>Hi, I'm Madhujeet Kumar Patel</h1><br>
+      <h4>BCA Student| Web Developer in the making</h4><br>
+      <button>Contact Me</button>
+   </div>
+   <div id="abo">
+      <h1>About Me</h1>
+      <p>I am a computer science student who enjoys building websites with HTML, CSS, and JavaScript.I like turning simple ideas into simple ideas into clean, working pages and I am learing something new every week.</p>  
+   </div>
+   <div id="skil">
+      <h1> My Skills</h1><br>
+      <h4>HTML</h4><br>
+      <div id="html"></div><br>
+      <h4 style="position: relative; left:-225px">CSS</h4><br>
+      <div id="css"></div><br>
+      <h4 style="position: relative; left:-220px">JavaScript</h4><br>
+      <div id="js"></div><br>
+      <h4>Python</h4><br>
+      <div id="py"></div><br>
+      
+   </div>   
+   <div id="mypro"> 
+      <h1 style="color: #3A75A4;">My Projects</h1>
+      <div class="ski" style="border-radius: 10px;color: #3A75A4;background-color: white; width: 250px;height: 350px;box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);">
+         <div style=" color: white;display: flex; align-items: center; justify-content: center; height: 150px;background-color:#3A75A4;border-radius: 10px "><i class="fa-solid fa-circle-info icon-style"></i></div>
+         <h4>Student Form</h4>
+         <p> A registration form with validation and a clean card layout.</p>
+         <button>View</button>
+
+      </div>
+      <div class="ski" style="border-radius: 10px;height: 350px;color: #3A75A4; background-color: #F6F5FA;width: 250px;height: 350px;box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);">
+         <div style="height: 150px; color: white; display: flex; align-items: center; justify-content: center; background-color:#2A9D87; border-radius: 10px;"><i class="fa-solid fa-bars"></i></div>
+         <h4>Marksheet Table</h4>
+         <p> A styled table with total percentage and highlighted fails.</p>
+         <button>View</button>
+      </div>
+      <div class="ski" style="border-radius: 10px;color: #3A75A4; background-color: #F6F5FA;width: 250px;height: 350px;box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);">
+         <div style="color:white; display: flex; align-items: center; justify-content: center;height: 150px;background-color: #E76F51 ; border-radius: 10px; "><i class="fa-solid fa-star"></i></div>
+         <h4>Product Card</h4>
+         <p> A responsive product layout built with Flexbox</p>
+         <button style="position: relative;top: 43px;">View</button>
+      </div>
+   </div>   
+      <div id="con">
+         <h1>Contact Me</h1>
+         <form action="code.html/submit" method="post">
+            <label for="name"></label>
+            <input type="text" class="bo" id="name" name="name" required placeholder="your name"><br>
+            <label for="email"></label>
+            <input type="email" class="bo" id="email" name="email" required placeholder=" your email"><br>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" required placeholder="your message"></textarea><br>
+            <button type="submit">Send Message</button>
+         </form>
+      </div> 
+      <footer>
+         <p>&copy; 2026 Madhujeet Kumar Patel. All rights reserved.</p>
+      </footer>
+</body>
+</html>

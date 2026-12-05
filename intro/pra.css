@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#223C57;
+    color:white;
+    height: auto;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: #1A3256;
+    height: 50px;
+}
+header h4{
+    position: relative;
+    top: 15px;
+}
+header nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:20px
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    height: 30px;
+    position: relative;
+    top: 6px;
+
+}
+header nav a:hover{
+    border-bottom: 2px solid rgb(250, 245, 243);
+}
+#into{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   position: relative;
+   top: 250px;
+}
+#into button{
+    background-color: rgb(252, 69, 8);
+    width: 130px;
+    height: 40px;
+    padding: 0px;
+    border: none;
+    color: white;
+    border-radius:50px;
+}
+#abo{
+    background-color: #F6F5FA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #1A3256;
+    height: 200px;
+    position: relative;
+    top: 600px;
+    gap: 20px;
+}
+#abo p{
+    box-shadow:2px 2px 3px 1px black;
+    width: 50%;
+    height: 40%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+#skil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    flex-direction: column;
+    position: relative;
+    top: 300px;
+    background-color: #d5d5d5;
+    color: #1A3256;
+    height: 600px;
+}
+#skil h1{
+    color: #1A3256;
+    position: relative;
+    top: 20px;
+}
+
+#skil div{
+     height: 20px;
+     width: 500px;
+    border-radius: 10px;
+}
+#skil h4{
+    position: relative;
+    top: 20px;
+    left: -220px;
+}
+#skil #html{
+    background-image:linear-gradient(to right, #1A3256 90%, white 10%);
+}
+#skil #css{
+    background-image:linear-gradient(to right, #1A3256 80%, white 20%);
+}
+#skil #js{
+    background-image:linear-gradient(to right, #1A3256 60%, white 40%);
+}
+#skil #py{
+    background-image:linear-gradient(to right, #1A3256 70%, white 30%);
+}
+#mypro{
+    background-color: #9090a1;
+    position: absolute;
+    top: 1300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: -10px;
+    height: 480px;
+    gap: 20px;
+    width: 100vw;
+    line-height: 1.5;
+}
+
+
+#mypro .ski button{
+    background-color: rgb(234, 108, 6);
+    width: 80px;
+    height: 40px;
+    padding: 0px;
+    border: none;
+    color: rgb(254, 252, 250);
+    border-radius:50px;
+    position: relative;
+    top: 45px;
+    left: 5px;
+}
+#mypro h1{
+    position: relative;
+    top: -200px;
+    left: 490px;
+}
+#mypro div div,h4,p,button {
+    padding: 10px;
+}
+footer{
+    background-color: #1A3256;
+    height: 100px;
+    position: absolute;
+    bottom: -1600px;
+    width: 100vw;
+    text-align: center;
+
+}
+#con{
+    background-color: #f3efef;
+    position: relative;
+    top: 750px;
+    display: flex;
+    justify-content: center;    
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+    color: #1A3256;
+}
+#con form{
+    position: relative;
+    top: -60px;
+    line-height: 2;
+}
+#con h1{
+    position: relative;
+    top:-60px;
+}
+#con form button{
+    background-color: rgb(234, 108, 6);
+    width: 400px;
+    height: 40px;
+    padding: 0px;
+    border: none;
+    color: rgb(254, 252, 250);
+    border-radius:50px;
+}
+#con form input{
+    width: 400px;
+    height: 40px;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
