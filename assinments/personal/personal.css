@@ -1,0 +1,351 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#0B1120,#2563EB);
+    width:100%;
+    min-height: 100vh;
+}
+#p1{
+    width:auto;
+    min-height:auto;
+}
+#p1 #nav p{
+    font-size: 60px;
+    font-weight: 800;
+}
+#nav{
+    display: flex;
+    height: 100px;
+    justify-content:space-between;
+    align-items: center;
+    padding:0 30px;
+    width: 100%;
+}
+#nav nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 300px;
+    width: 45%;
+}
+#nav nav a{
+    text-decoration: none;
+    font-size: 30px; 
+    cursor: pointer;
+}
+#nav nav a:hover{
+    border-bottom:3px solid #EEEEEE ;
+}
+#home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding:60px 80px;
+}
+#home p{
+    margin-top: 30px;
+}
+#home > div{
+    width: 55%;
+    font-size: 40px;
+}
+#home div .home-heading{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+#home picture img{
+    width: 600px; 
+    height: 600px ;
+    border-radius: 50%; 
+    border:8px solid #4285F4;
+    object-fit:cover;
+    box-shadow: 30px 20px 12px 10px #2e3031;
+}
+
+#home div button{
+    display:block;
+    height: 60px;
+    width: 250px;
+    border-radius:2rem;
+    background-color: transparent;
+    margin-top:25px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    border-color: #404040;
+}
+#home div button a{
+    text-decoration: none;
+    font-size: 20px;
+}
+#home div #social-icons{
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+#p2 #aboutme{
+    display: flex;
+    justify-content: space-between;
+    margin: 100px 80px;
+    
+}
+#p2 #aboutme #boxintro{
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+#p2 #aboutme #boxintro >div{
+    width:33%;
+    background:rgba(15,15,42,0.65);
+    border:1px solid rgba(59,130,246,0.4);
+}
+#p2 #aboutme #introduction h2{
+    font-size: 70px;
+}
+#p2 #aboutme #introduction h3{
+    font-size: 55px;
+    margin-bottom: 10px;
+    color:#93c5fd;
+}
+#p2 #aboutme #introduction p{
+    margin-bottom: 30px;
+    font-size: 40px;   
+}
+#p2 #aboutme #introduction{
+    width: 30%;
+}
+#p2 #aboutme #boxintro .box{
+    border: 2px solid rgb(50, 5, 90);
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding:25px 20px;
+    height:400px;
+    min-width:0;
+    margin-top: 150px;
+}
+#p2 #aboutme #boxintro .box div i{
+    font-size:40px;
+    color:#93c5fd;
+}
+#p2 #aboutme #boxintro .box h5{
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom:20px;
+}
+#p2 #aboutme #boxintro .box ul{
+    width: 100%;
+    padding-left: 22px;
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.5;
+}
+#p2 #aboutme #boxintro .box ul li{
+    margin-bottom:10px;
+    overflow-wrap:break-word;
+    word-break:normal;
+}
+#p2 #aboutme #introduction button{
+    border-radius: 1rem;
+    height: 60px;
+    width: 200px;
+    font-size: 20px;
+    background-color:transparent;
+    color: white;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+#p3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    gap:50px;
+    color:white;
+}
+#p3 #skills{
+    width: 35%;
+}
+#p3 #sbox div i{
+    font-size: 10px;
+}
+#p3 #skills h2{
+    font-size: 70px;
+    color:#93c5fd
+}
+#p3 #skills h1{
+    font-size: 80px;
+    margin-bottom: 10px;
+}
+#p3 #skills p{
+    font-size: 40px;
+    margin-bottom:24px;
+    color:#e2e8f0;
+}
+#p3 #skills button{
+    padding:20px;
+    border-radius:2rem;
+    background-color: transparent;
+    color:white;
+    font-size:20px;
+    cursor: pointer;
+    width: 190px;
+}
+#p3 #sbox{
+    width:65%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:20px;
+}
+#p3 #sbox div{
+    background:rgba(15,15,42,0.65);
+    border:1px solid rgba(59,130,246,0.4);
+    border-radius:14px;
+    padding:25px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:column;
+    gap:12px;
+    height: 200px;
+    transition: :transform 0.2s ease ,border-color 0.2s ease;
+}
+#p3 #sbox div i{
+    font-size: 42px;
+    color: #38bdf8;
+}
+#p3 #sbox div h4{
+    font-size: 16px;
+    color:white;
+}
+#p3 #sbox div:hover{
+    transform:translateY(-5px);
+    border-color:#60a5fa;
+}
+#p4{
+    display: flex;
+    margin:90px;
+    width: 100%;
+    padding:0 80px;
+    justify-content: space-between;
+}
+#p4 #education {
+    position: relative;
+    left:-80px;
+}
+
+#p4 #education h1{
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+#p4 #education h2{
+    font-size: 60px;
+     color:#93c5fd;
+    margin-bottom:10px;
+}
+#p4 #education button{
+    border-radius: 1rem;
+    height: 60px;
+    width: 200px;
+    font-size: 20px;
+    background-color:transparent;
+    color: white;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+#p4 #education p{
+    font-size: 40px;
+    max-width: 900px;
+    margin-bottom: 40px;
+}
+ 
+#p4 #ebox{
+    display: flex;
+    background-color:rgba(15,15,42,0.65) ;
+    height: 300px;
+    border-radius: 2rem;
+    padding: 60px 40px 30px 40px;
+    font-size: 30px;
+    max-width: 1200px;
+    justify-content: space-between;
+    position: relative;
+    right: 120px;
+}
+#p4 #ebox #ach1{
+    border-left: 8px solid #0c0ce0;
+    padding-left: 90px;
+    
+}
+#p4 #ebox #ach{
+    width: 40%;
+    
+}
+#p4 #ebox div h3 {
+    display: inline;
+}
+#p5{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:40px;
+    padding:50px 6%;
+    width: 100;
+    box-sizing: border-box;
+    position: relative;
+    left:-200px;
+}
+#p5 #contact {
+   
+}
+#p5 #contact h1{
+    font-size: 80px;
+} 
+#p5 #contact h3{
+    font-size: 60px;
+} 
+#p5 #contact p{
+    font-size: 40px;
+}
+#p5 #contact #ctag{
+    display: flex;
+    justify-content: space-between;
+}
+#p5 #contact #ctag p{
+    font-size: 20px;
+}
+#p5 fieldset{
+    position: static;
+    max-width: 600px;
+    width: 45%;
+    padding:25px;
+    border:1px solid #167bff;
+    border-radius:18px;
+    box-shadow:0 0 15px rgba(0,100,255,0.2);
+}
+#p5 fieldset form{
+    display: flex;
+    flex-direction: column;
+}
+#p5 fieldset form input,textarea{
+    width: 100%;
+    padding:13px;
+    margin-bottom:15px;
+    border:1px solid #244a7d;
+    border-radius: 10px;
+    background-color:#08172f;
+    color:white;
+    box-sizing: border-box;
+}
+#p5 fieldset form button{
+    height: fit-content;
+    background-color: rgb(3, 3, 211);
+    border-radius: 2rem;
+}

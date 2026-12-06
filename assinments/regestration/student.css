@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background:linear-gradient(to left,rgba(2,16,48,0.92),rgba(10,45,110,0.5)),url("VGU.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height:100vh;
+    color:white;
+}
+#s1{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+}
+#s1 h1{
+    font-size: 36px;
+    line-height: 1.2;
+}
+#s1 #s2 div:first-child i{
+    font-size: 60px;
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+#s1 #s2 div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#s1 #s2 ul{
+    display: flex;
+    gap:30px;
+    font-style:italic;
+    color:#93c5fd;
+    border-top:2px solid #0284c7;
+    padding-top:10px;
+    margin-top:15px;
+}
+fieldset{
+    width:480px;
+    background: rgba(11,28,68,0.85);
+    border:2px solid #0ea5e9;
+    border-radius: 15px;
+    padding:25px 30px;
+    box-shadow: 0 0 25px rgba(14,165,233,0.4);
+}
+fieldset>div:first-child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    margin-bottom: 20px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+fieldset>div:first-child p{
+    font-size: 13px;
+    color:#cbd5e1;
+    font-style: italic;
+    text-align: center;
+}
+fieldset>div:first-child i{
+    font-size: 32px;
+    color:#28bdf8;
+}
+fieldset>div:first-child h1{
+    font-size: 24px;
+}
+fieldset #f{
+    position: relative;
+    bottom: 9.5px;
+    right: 4px;
+}
+fieldset form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+fieldset form label{
+    font-family: 14px;
+    font-weight: 500;
+    color:#e2e8f0;
+    margin-top:4px;
+}  
+fieldset form label i{
+    color:#38bdf8;
+    margin-right: 6px;
+}
+fieldset form input,fieldset form select,fieldset form textarea{
+    padding:10px 12px;
+    width: 100%;
+    background:rgba(15,23,42.0.8);
+    border:1px solid #334155;
+    border-radius: 8px;
+    color:white;
+    font-size: 14px;
+    outline:none;
+
+}
+#gen{
+    display: flex;
+    align-items: center;
+    gap:15px;
+    margin:8px 0;
+}
+#gen input[type="radio"]{
+    width:auto;
+    accent-color: #0ea5e9;
+}
+fieldset form #button{
+    display: flex;
+    justify-content: space-between;
+    gap:15px;
+    margin-top: 15px;
+}
+fieldset form #button button{
+    width: 48%;
+    padding: 12px;
+    border:none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition:0.3s;
+}
+
+    
+
+#button button[type="submit"]{
+    background: linear-gradient(to right,#0284c7,#2563eb);
+
+}
+#button button[type="submit"]:hover{
+    background: :#1d4ed8;
+}
+#button button[type="reset"]{
+    background: #475569;
+
+}
+#button button[type="reset"]:hover{
+    background: #334155;
+}
